@@ -1,0 +1,4 @@
+.circuit
+V1 n1 n2 dc 3
+R1 n2 n1 4
+.end

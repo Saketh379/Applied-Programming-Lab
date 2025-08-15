@@ -1,0 +1,5 @@
+.circuit
+V1 n1 GND dc 3
+V1 n2 GND dc 3
+R1 n1 n1 5e3
+.end
